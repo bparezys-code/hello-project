@@ -11,7 +11,7 @@ print(greet("Alice"))    # Hello, Alice!
 print(farewell("Alice")) # Goodbye, Alice!
 ```
 
-## Runing tests
+## Running tests
 
 ```
 python -m pytest test_greet.py
